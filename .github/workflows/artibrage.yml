@@ -1,7 +1,7 @@
 name: Fetch Equity Futures Data via cURL
 
 on:
-   #repository_dispatch:
+   repository_dispatch:
    #workflow_dispatch:
 
 jobs:
@@ -89,9 +89,9 @@ jobs:
            
            
          
-            "BOSCHLTD|NFO:BOSCHLTD26DECFUT|NFO:BOSCHLTD27JANFUT|30|70"            
+                  
             "DIXON|NFO:DIXON26DECFUT|NFO:DIXON27JANFUT|200|250"
-            "BLUESTARCO|NFO:BLUESTARCO26DECFUT|NFO:BLUESTARCO27JANFUT|20|30"
+         
 
             
           )
