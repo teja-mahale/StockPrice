@@ -32,7 +32,7 @@ jobs:
           # Format:
           # NAME|SPOT_SYMBOL|FUTURE_SYMBOL|HIGH_DIFF_THRESHOLD|LOW_DIFF_THRESHOLD (LOW optional - fallback to DEFAULT)
           ENTRIES=(
-            "KAYNES|NSE:LODHA|NFO:LODHA27JANFUT|70|65"            
+            "KAYNES|NSE:LODHA|NFO:LODHA27JANFUT|70|60"            
           )
 
           DEFAULT_LOW_DIFF_THRESHOLD=4.50
